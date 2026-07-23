@@ -34,34 +34,34 @@ const InputArea = ({ onSendMessage, isTyping }) => {
   };
 
   return (
-    <div className="p-4 md:p-6 w-full max-w-3xl mx-auto">
-      <div className="relative flex flex-col bg-zinc-800/60 rounded-3xl border border-zinc-700/60 focus-within:border-zinc-600/80 transition-all duration-200 shadow-sm backdrop-blur-xl">
+    <div className="p-3 md:p-6 w-full max-w-3xl mx-auto">
+      <div className="relative flex items-end bg-white rounded-full border border-brand-dark/20 focus-within:border-brand-dark/40 transition-all duration-200 pr-2 md:pr-3">
         <textarea
           ref={textareaRef}
           value={message}
           onChange={handleInput}
           onKeyDown={handleKeyDown}
           placeholder="Message AI..."
-          className="w-full bg-transparent text-zinc-100 placeholder-zinc-500 px-5 pt-4 pb-14 max-h-[200px] outline-none resize-none overflow-y-auto leading-relaxed text-[15px]"
+          className="w-full bg-transparent text-brand-dark placeholder-brand-dark/40 pl-6 md:pl-7 pr-2 py-3.5 md:py-4 max-h-[150px] md:max-h-[200px] outline-none resize-none overflow-y-auto leading-relaxed text-[15px]"
           rows={1}
           disabled={isTyping}
         />
-        <div className="absolute right-3 bottom-3 flex items-center justify-end">
+        <div className="mb-1.5 md:mb-2 mr-1.5 md:mr-2 shrink-0">
           <button
             onClick={handleSend}
             disabled={!message.trim() || isTyping}
             className={clsx(
-              "p-2 rounded-xl flex items-center justify-center transition-all duration-200",
+              "p-2.5 rounded-full flex items-center justify-center transition-all duration-200",
               message.trim() && !isTyping
-                ? "bg-zinc-100 text-zinc-900 hover:bg-zinc-200 cursor-pointer shadow-none"
-                : "bg-zinc-800 text-zinc-600 cursor-not-allowed border border-zinc-700/50"
+                ? "bg-brand-hover text-brand-bg hover:bg-brand-dark cursor-pointer"
+                : "bg-brand-dark/5 text-brand-dark/30 cursor-not-allowed border border-brand-dark/5"
             )}
           >
             <SendHorizontal size={18} strokeWidth={2.5} className={isTyping ? "animate-pulse" : ""} />
           </button>
         </div>
       </div>
-      <div className="text-center mt-3 text-xs text-zinc-500 tracking-wide">
+      <div className="text-center mt-3 text-[10px] sm:text-[11px] text-brand-dark/40 tracking-normal font-medium">
         AI can make mistakes. Verify important information.
       </div>
     </div>

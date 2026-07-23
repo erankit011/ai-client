@@ -4,11 +4,14 @@
 
 @theme {
   --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-bg: #F0EAD6;
+  --color-brand-dark: #1F150C;
+  --color-brand-hover: #412D15;
 }
 
 @layer base {
   body {
-    @apply bg-zinc-900 text-zinc-100 antialiased font-sans m-0 p-0 h-screen overflow-hidden;
+    @apply bg-brand-bg text-brand-dark antialiased font-sans m-0 p-0 h-[100dvh] overflow-hidden;
   }
   
   b, strong {

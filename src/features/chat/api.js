@@ -2,9 +2,7 @@
 import { axiosInstance } from '../../api/axios';
 
 // Initial chat data for UI preview
-let mockChatHistory = [
-  { id: '1', role: 'ai', text: 'Hello! I am a fast AI assistant powered by Mistral. How can I help you today?', timestamp: Date.now() - 100000 },
-];
+let mockChatHistory = [];
 
 export const fetchChatHistory = async () => {
   // Simulate a network delay when fetching chat history
