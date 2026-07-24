@@ -24,7 +24,7 @@ function App() {
         <header className="md:hidden flex items-center p-4 border-b border-brand-dark/10 bg-brand-bg z-10 sticky top-0">
           <button
             onClick={() => dispatch(toggleSidebar())}
-            className="p-2 -ml-2 text-brand-dark/60 hover:text-brand-dark rounded-md transition-colors hover:bg-brand-dark/5"
+            className="cursor-pointer p-2 -ml-2 text-brand-dark/60 hover:text-brand-dark rounded-md transition-colors hover:bg-brand-dark/5"
           >
             <Menu size={24} />
           </button>
